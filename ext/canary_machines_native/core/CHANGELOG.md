@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.8.1](https://github.com/seuros/canary_machines/compare/canary-machines-v0.8.0...canary-machines-v0.8.1) (2026-12-31)
+
+
+### Bug Fixes
+
+* **deps:** require magnus 0.10 and matryona-machines 0.8 ([a3855b9](https://github.com/seuros/canary_machines/commit/a3855b9f786ad93640f8ec12e8eae25b9127f3c4))
+
 ## [0.8.0](https://github.com/seuros/canary_machines/compare/canary-machines-v0.7.0...canary-machines-v0.8.0) (2026-11-16)
 
 

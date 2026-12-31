@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.7.2](https://github.com/seuros/canary_machines/compare/canary_machines/v0.7.1...canary_machines/v0.7.2) (2026-12-31)
+
+
+### Bug Fixes
+
+* **deps:** raise the budget-machines floor to 0.6.2 ([c196b8d](https://github.com/seuros/canary_machines/commit/c196b8ddf53b0a5b5c471740ce8c613ef826a007))
+* **deps:** require magnus 0.10 and matryona-machines 0.8 ([a3855b9](https://github.com/seuros/canary_machines/commit/a3855b9f786ad93640f8ec12e8eae25b9127f3c4))
+
 ## [0.7.1](https://github.com/seuros/canary_machines/compare/canary_machines/v0.7.0...canary_machines/v0.7.1) (2026-11-16)
 
 
